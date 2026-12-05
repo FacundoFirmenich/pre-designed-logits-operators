@@ -27,3 +27,7 @@ Research on **white-box, pre-softmax, pre-designed** inference operators. TALM a
 **First protocol:** GSM8K, 4-bit Qwen, 60 new prompts, ten fixed seeds per prompt, with/without QAS pairs for first-party operators and external competitors, Z‑Explorer tail search, and a five-prompt inverse thinking panel. Checkpoint and evaluate every five prompts. Admit DoLa only if its mechanism works on the same Qwen. The freeze is a design: it contains no results from this campaign.
 
 **Bilingual convention.** Publish documentation, run notes, checkpoint reports, and interpretation in Spanish and English. IDs, seeds, code, metrics, raw data, and hashes have one shared identity. Translation does not create a new experiment or change its design.
+
+## Posición científica integrada / Integrated scientific position
+
+- [TALON: prediseño, verificación local y posición científica integrada (ES/EN)](docs/paper-01/INTEGRATED_SCIENTIFIC_EDITORIAL_POSITION_20261205_ES_EN.md). Documento bilingüe con trazabilidad del prediseño, receta vigente, complementariedad por jurisdicciones, revisión de ocho comparadores y alcance editorial del primer artículo; no modifica operadores, recetas ni datos. / Bilingual synthesis of predesign traceability, current recipe, local complementarity, eight comparator papers and the first paper scope; it does not modify operators, recipes or data.
